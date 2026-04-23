@@ -34,13 +34,13 @@ const personalData = {
     edu2Year: "2021Year - 2022Year",
     edu2Course: "12th",
     edu2Stream: "Science",
-    edu2College: "SSM GKP",
+    edu2College: "TDIC GKP",
 
 
     edu3Year: "2019Year - 2020Year",
     edu3Course: "10th",
     edu3Stream: "Science",
-    edu3College: "SSM GKP",
+    edu3College: "TDIC GKP",
 
 
     // Portfolio Section
